@@ -2,6 +2,7 @@ import React from "react";
 import "../Styles/LandingPage.css";
 import { TextGenerateEffect } from "./TextGenerationEffect";
 
+
 export default function LandingPage(): React.JSX.Element {
   return (
     <div className="landing-page">

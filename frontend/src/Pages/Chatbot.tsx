@@ -12,11 +12,12 @@ type ChatResponse = {
   response: string;
 };
 
-const STORAGE_KEY = "kinex_chat";
-const API_URL = "http://localhost:8000/chat";
+const STORAGE_KEY = import.meta.env.VITE_STORAGE_KEY;
+const API_URL = `${import.meta.env.VITE_API_URL}/chat`;
 
-const MAX_CONTEXT_MESSAGES = 20;
-const MAX_STORED_MESSAGES = 100;
+
+const MAX_CONTEXT_MESSAGES = Number(import.meta.env.VITE_MAX_CONTEXT_MESSAGES);
+const MAX_STORED_MESSAGES = Number(import.meta.env.VITE_MAX_STORED_MESSAGES);
 
 export default function Chatbot() {
   const [input, setInput] = useState("");
