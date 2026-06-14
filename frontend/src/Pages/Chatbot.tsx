@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import "../styles/Chatbot.css";
+import "../Styles/Chatbot.css";
 
 type Message = {
   id: string;
